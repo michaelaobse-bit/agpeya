@@ -1,0 +1,35 @@
+AGPEYA IN AMHARIC - OFFLINE APP FOR iPHONE
+==========================================
+
+This folder is the whole app. It must be put on a free web host once,
+then added to your iPhone's Home Screen from Safari. After that it opens
+without internet.
+
+A. PUT IT ONLINE (once, on a computer, about 10 minutes) - GitHub Pages
+  1. Go to github.com and sign in, or create a free account.
+  2. Click "+" (top right) > "New repository". Name it: agpeya
+     Leave it Public (free GitHub Pages needs a public repository). Click "Create repository".
+  3. On the new page click "uploading an existing file".
+     Drag in all the files from this folder (not the folder itself):
+       index.html, book.json, sw.js, manifest.webmanifest,
+       icon-180.png, icon-192.png, icon-512.png
+     Click "Commit changes".
+  4. Open Settings > Pages. Under "Build and deployment" set
+     Source: Deploy from a branch, Branch: main, folder: / (root). Click Save.
+  5. Wait 1-2 minutes and refresh. The Pages screen shows your address:
+       https://YOUR-GITHUB-NAME.github.io/agpeya/
+
+B. PUT IT ON YOUR iPHONE
+  1. Delete the old Agpeya icon (the one that opens Claude).
+  2. Open the address above in Safari, with internet on.
+  3. Tap Share > "Add to Home Screen" > Add.
+  4. Open the new icon once with internet on. Wait until the home screen says:
+       "Saved on this phone. It works without internet."
+  5. Test it: turn on Airplane Mode and open the app.
+
+NOTES
+  - Anyone who has the address can open it, because the repository is public.
+  - To update the book later: upload the new files to the same repository,
+    with the VERSION line in sw.js changed (for example agpeya-am-v2),
+    then open the app once with internet on.
+  - If it ever stops opening offline, open it once with internet on.
